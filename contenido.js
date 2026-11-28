@@ -195,10 +195,12 @@ const DIAS = [
     mensaje: `
       Una de las cosas que más me gustan de nosotros: nos reímos de cualquier cosa.
 
-      Tu misión de hoy es reírte mucho. Y si necesitas ayuda, aquí estoy, haciendo caras como siempre.
+      Y nadie en el mundo hace caras como tú. Nunca dejes de hacerlas.
+
+      Tu misión de hoy es reírte mucho, y la mía es reírme contigo.
     `,
     foto: "fotos/dia19.jpg",
-    pieFoto: "Nosotros, siendo nosotros",
+    pieFoto: "La reina de las caras 👑",
   },
   {
     dia: 20,
