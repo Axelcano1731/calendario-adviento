@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calendario de Adviento</title>
+  <meta name="description" content="24 puertitas, una por cada día hasta Nochebuena.">
+  <meta name="theme-color" content="#0e3029">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Vista previa al compartir el link por WhatsApp -->
+  <meta property="og:title" content="Un calendario de adviento para ti 🎄">
+  <meta property="og:description" content="Cada día de diciembre se abre una puertita nueva.">
+
+  <!-- Para poder "Agregar a pantalla de inicio" en el celular -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Adviento">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <canvas id="nieve" aria-hidden="true"></canvas>
+
+  <div class="banner-prueba" id="banner-prueba" hidden>
+    <span id="banner-texto">Modo prueba</span>
+    <button type="button" id="borrar">Borrar progreso</button>
+  </div>
+
+  <header class="cabecera">
+    <div class="luces" id="luces" aria-hidden="true"></div>
+    <p class="eyebrow" id="eyebrow">Diciembre</p>
+    <h1>Calendario de Adviento</h1>
+    <p class="para" id="para">para ti</p>
+    <p class="estado" id="estado"></p>
+    <p class="cuenta" id="cuenta"></p>
+  </header>
+
+  <main>
+    <ul class="calendario" id="calendario" aria-label="Puertas del calendario"></ul>
+  </main>
+
+  <footer class="pie" id="pie"></footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-fondo" data-cerrar></div>
+    <article class="tarjeta" role="dialog" aria-modal="true" aria-labelledby="tarjeta-titulo">
+      <button type="button" class="cerrar" data-cerrar aria-label="Cerrar">&times;</button>
+      <div class="contenido-dia">
+        <p class="tarjeta-fecha" id="tarjeta-fecha"></p>
+        <div class="tarjeta-emoji" id="tarjeta-emoji" aria-hidden="true"></div>
+        <h2 id="tarjeta-titulo"></h2>
+        <div class="tarjeta-cuerpo" id="tarjeta-cuerpo"></div>
+      </div>
+      <nav class="tarjeta-nav" aria-label="Otros días">
+        <button type="button" id="anterior">‹ Día anterior</button>
+        <button type="button" id="siguiente">Día siguiente ›</button>
+      </nav>
+    </article>
+  </div>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <script src="contenido.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
