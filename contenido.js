@@ -17,7 +17,7 @@
 
 const CONFIG = {
   nombre: "mi princesita", // sale arriba como "para mi princesita"
-  firma: "tu amor",        // firma de los vales y del pie de página
+  firma: "tu amorsh",      // firma de los vales y del pie de página
   anio: 2026,
   clavePrueba: "duende",   // abre todas las puertas con ?prueba=duende (ver LEEME.md)
 };
@@ -30,6 +30,8 @@ const DIAS = [
     mensaje: `
       Bienvenida a tu calendario de adviento, mi princesita.
 
+      Esta es nuestra cuarta Navidad juntos, y quiero que sea la más especial de todas.
+
       Desde hoy y hasta Nochebuena, cada día se abrirá una puertita nueva. Algunas traen mensajes, otras vales y otras pequeños retos.
 
       Todas guardan lo mismo: lo mucho que te amo.
@@ -40,7 +42,7 @@ const DIAS = [
     emoji: "☕",
     titulo: "Para empezar bien el día",
     mensaje: `Hoy empiezo a consentirte en serio, mi amorsh.`,
-    vale: "Un desayuno en la cama con chocolatico caliente, el día que tú escojas.",
+    vale: "Un desayuno en la cama con tu café con leche, el día que tú escojas.",
   },
   {
     dia: 3,
@@ -149,10 +151,10 @@ const DIAS = [
   },
   {
     dia: 14,
-    emoji: "🍝",
-    titulo: "Hoy cocino yo",
-    mensaje: `Tú solo tienes que sentarte y dejarte consentir.`,
-    vale: "Una cena preparada por mí… y yo lavo la loza.",
+    emoji: "🍣",
+    titulo: "Noche de sushi (o ramen)",
+    mensaje: `Si hay algo que nos une casi tanto como el amor, es el sushi. Y el ramen. 😄`,
+    vale: "Una cita de sushi o ramen: tú escoges cuál, yo invito.",
   },
   {
     dia: 15,
@@ -173,12 +175,12 @@ const DIAS = [
   },
   {
     dia: 17,
-    emoji: "📝",
-    titulo: "Tres deseos",
+    emoji: "🌍",
+    titulo: "Nuestros sueños",
     mensaje: `
-      Escribe en un papel tres deseos para el año que viene. Yo haré lo mismo.
+      Yo tengo claros mis dos sueños más grandes: irnos a vivir juntos y conocer otro país contigo.
 
-      Los leemos juntos en Año Nuevo.
+      Escribe en un papel tus deseos para el año que viene. Yo haré lo mismo y los leemos juntos en Año Nuevo.
     `,
   },
   {
@@ -204,14 +206,19 @@ const DIAS = [
   },
   {
     dia: 20,
-    emoji: "🎤",
-    titulo: "Karaoke",
-    mensaje: `Tú pones la canción, yo pongo la vergüenza.`,
-    vale: "Un karaoke a dúo. Sí, incluso esa canción.",
+    emoji: "🌻",
+    titulo: "Lo que más admiro de ti",
+    mensaje: `
+      La vida no siempre te la ha puesto fácil. Y aun así, siempre sigues adelante.
+
+      Admiro tu fuerza, tu forma de levantarte y de seguir sonriendo a pesar de todo.
+
+      Me llenas de orgullo, mi princesita.
+    `,
   },
   {
     dia: 21,
-    emoji: "🎁",
+    emoji: "🔎",
     titulo: "Una pista de tu regalo",
     mensaje: `
       No te voy a decir qué es, pero te dejo una pista:
@@ -229,23 +236,25 @@ const DIAS = [
   {
     dia: 23,
     emoji: "⏳",
-    titulo: "Casi, casi",
+    titulo: "1.407 días",
     mensaje: `
       Mañana es Nochebuena.
 
-      Hoy solo quiero decirte que este año fue mejor porque lo vivimos juntos.
+      Desde aquel 15 de febrero de 2023 llevamos 1.407 días juntos. No todos fueron fáciles, pero volvería a escogerte en cada uno de ellos.
     `,
   },
   {
     dia: 24,
-    emoji: "🎅",
+    emoji: "🎁",
     titulo: "¡Feliz Nochebuena!",
     mensaje: `
-      Llegaste a la última puerta, mi princesita.
+      Llegaste a la última puerta, mi princesita. Gracias por abrir cada una conmigo.
 
-      Gracias por abrir cada una conmigo. Te amo hoy, mañana y en todas las navidades que nos queden.
+      Sé que hay alguien que te hace muchísima falta, sobre todo en estas fechas: tu papá.
 
-      Ahora sí: tu regalo te está esperando. Lo escogí con todo mi corazón. 🎁
+      Por eso escogí tu regalo pensando en él, para que lo lleves siempre contigo, cerca del corazón.
+
+      Te amo hoy, mañana y en todas las navidades que nos queden. Ahora sí: tu regalo te está esperando.
     `,
   },
 ];
